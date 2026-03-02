@@ -1,0 +1,5 @@
+Type,Scenario,Training_Time_Seconds
+Strong Scaling,Partitions 20,65.44
+Strong Scaling,Partitions 40,64.75
+Weak Scaling,10% Data,44.87
+Weak Scaling,20% Data,65.0

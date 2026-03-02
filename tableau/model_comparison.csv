@@ -1,0 +1,5 @@
+Model,Validation_RMSE
+Linear Regression,90.43797107528013
+Decision Tree,89.03174541874488
+Random Forest,89.0484846857086
+Gradient Boosted Trees,89.04536538598597
